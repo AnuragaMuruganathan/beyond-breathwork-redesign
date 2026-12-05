@@ -1,0 +1,57 @@
+{
+  "site": "beyond-breathwork",
+  "originalUrl": "https://www.beyond-breathwork.com/",
+  "originalDomain": "beyond-breathwork.com",
+  "siteType": "single-page",
+  "industry": "breathwork-wellness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+
+  "fonts": {
+    "logoFont": "Lovelo Black",
+    "allowed": ["Lovelo"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#0057B8", "#F96566"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "non-sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.35,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#41 Soft Minimalism",
+    "supporting": ["#33 Organic / Biomorphic"],
+    "layout": ["#65 Immersive Full-Screen"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Single-page redesign keeping original Lovelo logo font across the whole site.",
+    "Hero uses original background video without controls.",
+    "Each section fills one screen on desktop; no gaps between sections.",
+    "No small headings, no number labels, no play/pause buttons."
+  ]
+}

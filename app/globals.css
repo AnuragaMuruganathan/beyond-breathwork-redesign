@@ -1,0 +1,162 @@
+@font-face {
+  font-family: 'Lovelo';
+  src: url('/assets/Lovelo_Black.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --header-h: 72px;
+  --header-offset: 0px;
+  --gutter: clamp(16px, 4vw, 56px);
+  --max: 1440px;
+  --section-y: clamp(16px, 3vh, 32px);
+  --gap: clamp(12px, 1.6vw, 24px);
+  --nav-size: 17px;
+  --footer-h: 180px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lovelo', sans-serif;
+  background-color: #F5F3EF;
+  color: #1A1A1A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: var(--header-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Frame utility for single-screen sections */
+.frame {
+  height: calc(100svh - var(--header-offset));
+  min-height: calc(100svh - var(--header-offset));
+  display: flex;
+  flex-direction: column;
+  overflow: clip;
+}
+
+/* Last section fits with footer */
+main > section:last-of-type {
+  height: calc(100svh - var(--header-offset) - var(--footer-h));
+  min-height: calc(100svh - var(--header-offset) - var(--footer-h));
+  overflow: clip;
+}
+
+/* Hide scrollbar but allow scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Contact section vertical scaling for short vs tall desktop viewports */
+@media (min-width: 1024px) and (max-height: 799px) {
+  .contact-frame {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+  .contact-frame .contact-grid {
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+  .contact-frame .contact-col {
+    justify-content: space-between;
+  }
+  .contact-frame .contact-head {
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+  .contact-frame .contact-body {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .contact-frame .contact-stack {
+    gap: 0.75rem;
+  }
+  .contact-frame .contact-form {
+    padding: 1.5rem;
+  }
+  .contact-frame .contact-input {
+    padding: 0.625rem 1rem;
+    font-size: 0.875rem;
+  }
+  .contact-frame .contact-textarea {
+    min-height: 3rem;
+  }
+  .contact-frame .contact-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+  }
+  .contact-frame .contact-badge {
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (min-width: 1024px) and (min-height: 800px) {
+  .contact-frame {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+  .contact-frame .contact-grid {
+    gap: 2.5rem;
+    align-items: stretch;
+  }
+  .contact-frame .contact-col {
+    justify-content: space-between;
+  }
+  .contact-frame .contact-head {
+    font-size: 3.5rem;
+    line-height: 1.05;
+  }
+  .contact-frame .contact-body {
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .contact-frame .contact-stack {
+    gap: 1.25rem;
+  }
+  .contact-frame .contact-form {
+    padding: 2rem;
+  }
+  .contact-frame .contact-input {
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+  }
+  .contact-frame .contact-textarea {
+    min-height: 4rem;
+  }
+  .contact-frame .contact-btn {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+  .contact-frame .contact-badge {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+  }
+}

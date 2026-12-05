@@ -1,0 +1,28 @@
+{
+  "site": "beyond-breathwork",
+  "industry": "breathwork-wellness",
+  "style": {
+    "primary": "#41 Soft Minimalism",
+    "supporting": ["#33 Organic / Biomorphic"],
+    "layout": ["#65 Immersive Full-Screen"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Lovelo Black"],
+  "palette": ["#0057B8", "#F96566", "#F5F3EF", "#1A1A1A"],
+  "hero": "full-screen cinematic video background with centred kinetic logo-wordmark, no controls",
+  "sections": [
+    "full-screen video hero",
+    "single-screen services: three large soft cards on warm neutral",
+    "single-screen impact stats: dark panel with bold numbers",
+    "single-screen experience: split image + benefit list",
+    "single-screen science/blog: two full-bleed photo tiles",
+    "single-screen testimonials: large quote with avatar chips",
+    "single-screen values: four icon pillars on neutral",
+    "single-screen CTA + contact form",
+    "compact footer"
+  ],
+  "motifs": ["circular logo shape as soft biomorphic masks and button radii"],
+  "components": ["KineticHeading", "StatBlock", "TestimonialSlider", "ValuePillar", "ContactForm"],
+  "header": "sticky, logo left, hamburger right, full-screen mobile menu",
+  "footer": "compact single-line footer on dark charcoal"
+}
